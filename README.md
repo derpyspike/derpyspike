@@ -39,7 +39,7 @@ A few of the things I'm working on:
 
 
 <div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=derpyspike&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=derpyspike&show_icons=true&hide_border=true&count_private=true&hide_rank=true" alt="GitHub stats" />
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=derpyspike&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
 
 ![Profile views](https://komarev.com/ghpvc/?username=derpyspike&style=flat-square&color=b39ddb&label=Profile+views)
