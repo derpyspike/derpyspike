@@ -26,7 +26,9 @@ A few of the things I'm working on:
 - [**Jentastic for Android**](https://github.com/derpyspike/nexus-android): Android and Linux desktop client, a fork of Meshtastic-Android for the jentastic firmware.
   - RSSI, SNR, relay, hops and frequency error on every message, plus traffic stats per channel, port, node and relay
   - Zero-hop traceroutes, a JenCore console and MeshCore contacts, file transfers and a vault viewer for Jentastic nodes
+- [**OxiMesh**](https://github.com/derpyspike/oximesh): Multi protocol,modulation and modular firmware for LoRa in Rust+Embassy, so in short Jentastic in Rust.
 - [**Muxtastic**](https://github.com/derpyspike/muxtastic): one radio, many apps; a Rust multiplexer with MQTT bridging and a web dashboard.
+
 
 ### 📶 OpenStick 4G dongles
 - [**OpenStick-Builder**](https://github.com/derpyspike/OpenStick-Builder): Debian image builder for MSM8916 dongles
